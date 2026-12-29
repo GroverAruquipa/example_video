@@ -1,0 +1,14 @@
+
+# Auxiliares de LaTeX (se regeneran al compilar; si se suben, rompen compilaciones nuevas)
+*.aux
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
